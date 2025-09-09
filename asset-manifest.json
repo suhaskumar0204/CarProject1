@@ -1,0 +1,38 @@
+{
+  "files": {
+    "main.css": "/CarProject1/static/css/main.5329e5ca.css",
+    "main.js": "/CarProject1/static/js/main.98bec381.js",
+    "static/css/721.0b0cbe82.chunk.css": "/CarProject1/static/css/721.0b0cbe82.chunk.css",
+    "static/js/721.ea74e186.chunk.js": "/CarProject1/static/js/721.ea74e186.chunk.js",
+    "static/css/261.48775e4a.chunk.css": "/CarProject1/static/css/261.48775e4a.chunk.css",
+    "static/js/261.277a88ad.chunk.js": "/CarProject1/static/js/261.277a88ad.chunk.js",
+    "static/css/88.c303eab6.chunk.css": "/CarProject1/static/css/88.c303eab6.chunk.css",
+    "static/js/88.d1ebe1d7.chunk.js": "/CarProject1/static/js/88.d1ebe1d7.chunk.js",
+    "static/css/142.4d520464.chunk.css": "/CarProject1/static/css/142.4d520464.chunk.css",
+    "static/js/142.b64901ed.chunk.js": "/CarProject1/static/js/142.b64901ed.chunk.js",
+    "static/css/673.eee8687e.chunk.css": "/CarProject1/static/css/673.eee8687e.chunk.css",
+    "static/js/673.55791cc6.chunk.js": "/CarProject1/static/js/673.55791cc6.chunk.js",
+    "static/css/747.257e1fb2.chunk.css": "/CarProject1/static/css/747.257e1fb2.chunk.css",
+    "static/js/747.28c73f2a.chunk.js": "/CarProject1/static/js/747.28c73f2a.chunk.js",
+    "static/js/757.62742554.chunk.js": "/CarProject1/static/js/757.62742554.chunk.js",
+    "index.html": "/CarProject1/index.html",
+    "main.5329e5ca.css.map": "/CarProject1/static/css/main.5329e5ca.css.map",
+    "main.98bec381.js.map": "/CarProject1/static/js/main.98bec381.js.map",
+    "721.0b0cbe82.chunk.css.map": "/CarProject1/static/css/721.0b0cbe82.chunk.css.map",
+    "721.ea74e186.chunk.js.map": "/CarProject1/static/js/721.ea74e186.chunk.js.map",
+    "261.48775e4a.chunk.css.map": "/CarProject1/static/css/261.48775e4a.chunk.css.map",
+    "261.277a88ad.chunk.js.map": "/CarProject1/static/js/261.277a88ad.chunk.js.map",
+    "88.c303eab6.chunk.css.map": "/CarProject1/static/css/88.c303eab6.chunk.css.map",
+    "88.d1ebe1d7.chunk.js.map": "/CarProject1/static/js/88.d1ebe1d7.chunk.js.map",
+    "142.4d520464.chunk.css.map": "/CarProject1/static/css/142.4d520464.chunk.css.map",
+    "142.b64901ed.chunk.js.map": "/CarProject1/static/js/142.b64901ed.chunk.js.map",
+    "673.eee8687e.chunk.css.map": "/CarProject1/static/css/673.eee8687e.chunk.css.map",
+    "673.55791cc6.chunk.js.map": "/CarProject1/static/js/673.55791cc6.chunk.js.map",
+    "747.257e1fb2.chunk.css.map": "/CarProject1/static/css/747.257e1fb2.chunk.css.map",
+    "747.28c73f2a.chunk.js.map": "/CarProject1/static/js/747.28c73f2a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5329e5ca.css",
+    "static/js/main.98bec381.js"
+  ]
+}
