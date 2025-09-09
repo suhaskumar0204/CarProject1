@@ -1,0 +1,149 @@
+/* Reset */
+.about-page {
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.about-hero {
+  background-image: url("/images/about-banner.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 100px 20px;
+  position: relative;
+  color: white;
+  text-align: center;
+}
+
+.about-hero .overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 60px 20px;
+}
+
+.about-hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.about-hero p {
+  font-size: 18px;
+}
+
+/* Intro Section */
+.about-intro {
+  padding: 50px 20px;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.about-intro h2 {
+  color: #00509d;
+  margin-bottom: 10px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  background-color: #f0f0f0;
+  padding: 20px 30px;
+  border-radius: 10px;
+  width: 180px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.stat-box h3 {
+  font-size: 32px;
+  color: #e60000;
+}
+
+.stat-box p {
+  font-size: 14px;
+}
+
+/* Mission & Vision Section */
+.about-mission {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 60px 20px;
+  background-color: #fafafa;
+  gap: 30px;
+}
+
+.about-mission .box {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-mission h2 {
+  margin-bottom: 10px;
+  color: #e60000;
+}
+
+/* Why Choose Us */
+.why-choose {
+  padding: 60px 20px;
+  background-color: #fefefe;
+  text-align: center;
+}
+
+.why-choose h2 {
+  color: #00509d;
+  margin-bottom: 40px;
+}
+
+.features-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.feature-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 250px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-card h3 {
+  color: #e60000;
+  margin-bottom: 10px;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .stats,
+  .about-mission,
+  .features-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .stat-box,
+  .feature-card,
+  .about-mission .box {
+    width: 90%;
+  }
+
+  .about-hero h1 {
+    font-size: 34px;
+  }
+}

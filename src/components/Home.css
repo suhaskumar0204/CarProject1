@@ -1,0 +1,136 @@
+/* Home.css */
+
+.home-page {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Hero Section */
+.hero {
+    /* Updated background image with a more visually appealing one, ensure it's royalty-free or your own */
+    background-image: url("https://images.unsplash.com/photo-1542362567-b07281cc1c9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0NTc2MDJ8MHwxfHNlYXJjaHwyM3x8Y2Fyc3xlbnwwfHx8fDE3MTk3NDQ0NjB8MA&ixlib=rb-4.0.3&q=80&w=1080");
+    background-size: cover;
+    background-position: center;
+    padding: 120px 20px; /* Increased padding */
+    text-align: center;
+    color: #fff;
+    position: relative;
+    overflow: hidden; /* For particles or other overlay effects */
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.65); /* Slightly darker overlay */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px; /* Increased max-width */
+    margin: auto;
+    animation: fadeIn 1s ease-out; /* Fade-in animation for hero content */
+}
+
+.hero h1 {
+    font-size: 56px; /* Larger heading */
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Text shadow for better readability */
+}
+
+.hero p {
+    font-size: 20px; /* Larger paragraph text */
+    margin-bottom: 40px; /* More space below paragraph */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 15px 30px; /* Larger button */
+    background-color: #e60000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px; /* Slightly more rounded corners */
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Added transform for subtle press effect */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Button shadow */
+}
+
+.hero-btn:hover {
+    background-color: #cc0000;
+    transform: translateY(-3px); /* Lift effect on hover */
+}
+
+.hero-btn:active {
+    transform: translateY(0); /* Press effect */
+}
+
+/* Features Section */
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px; /* Increased gap */
+    padding: 60px 20px; /* Increased padding */
+    background-color: #f0f2f5; /* Lighter background */
+}
+
+.feature-card {
+    background: #fff;
+    border-radius: 12px; /* More rounded corners */
+    padding: 35px 25px; /* Increased padding */
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1); /* Stronger shadow */
+    flex: 1 1 280px; /* Adjusted flex basis */
+    max-width: 320px; /* Adjusted max-width */
+    transition: transform 0.4s ease, box-shadow 0.4s ease; /* Smoother transition */
+    cursor: pointer; /* Indicate interactivity */
+}
+
+.feature-card:hover {
+    transform: translateY(-8px) scale(1.02); /* More pronounced lift and slight scale */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); /* Stronger shadow on hover */
+}
+
+.feature-card h3 {
+    color: #e60000;
+    margin-bottom: 15px; /* More space below heading */
+    font-size: 24px; /* Larger heading */
+}
+
+.feature-card p {
+    color: #555;
+    font-size: 16px; /* Larger paragraph text */
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .feature-card {
+        flex-basis: 90%; /* Occupy more width on smaller screens */
+        max-width: 90%;
+    }
+}

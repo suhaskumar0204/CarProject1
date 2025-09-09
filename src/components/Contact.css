@@ -1,0 +1,176 @@
+/* Contact.css */
+
+.contact-page {
+    padding: 40px 20px;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa; /* Light background for the page */
+}
+
+.contact-page h2 {
+    text-align: center;
+    margin-bottom: 40px; /* More space below heading */
+    font-size: 38px; /* Larger heading */
+    color: #333;
+    position: relative;
+}
+
+.contact-page h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #e60000;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px; /* Increased gap */
+    justify-content: center; /* Center items if not enough to fill space */
+    max-width: 1100px; /* Wider container */
+    margin: auto;
+    background-color: #ffffff; /* White background for the main content area */
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1); /* Deeper shadow */
+    padding: 40px; /* Increased padding inside container */
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 300px; /* Wider info section */
+    padding: 20px;
+    border-right: 1px solid #eee; /* Subtle separator */
+    animation: fadeInLeft 0.8s ease-out; /* Animation for info section */
+}
+
+.contact-info h3 {
+    margin-top: 25px; /* More space above headings */
+    color: #e60000;
+    font-size: 28px; /* Larger info headings */
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin: 8px 0; /* More space between paragraphs */
+    color: #555;
+    font-size: 16px; /* Larger font size */
+    display: flex;
+    align-items: center;
+}
+
+.contact-info p svg { /* If you add icons */
+    margin-right: 10px;
+    color: #e60000;
+    font-size: 20px;
+}
+
+.contact-form {
+    flex: 1;
+    min-width: 300px; /* Wider form section */
+    padding: 20px;
+    animation: fadeInRight 0.8s ease-out; /* Animation for form section */
+}
+
+.contact-form h3 {
+    margin-bottom: 25px; /* More space below form heading */
+    color: #333;
+    font-size: 28px; /* Larger form heading */
+    text-align: center;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* More space between form elements */
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 14px 18px; /* Increased padding */
+    font-size: 16px; /* Larger font size */
+    border-radius: 8px; /* More rounded corners */
+    border: 1px solid #ddd; /* Lighter border */
+    resize: vertical;
+    background-color: #fefefe;
+    transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #00509d; /* Blue border on focus */
+    box-shadow: 0 0 8px rgba(0, 80, 157, 0.2); /* Blue shadow on focus */
+    background-color: #fff;
+}
+
+.contact-form button {
+    padding: 15px; /* Larger button padding */
+    background-color: #e60000;
+    color: #fff;
+    border: none;
+    border-radius: 8px; /* More rounded button */
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 18px; /* Larger button font */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Button shadow */
+}
+
+.contact-form button:hover {
+    background-color: #cc0000;
+    transform: translateY(-3px); /* Lift effect */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.contact-form button:active {
+    transform: translateY(0); /* Press effect */
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        padding: 20px; /* Adjust padding for mobile */
+    }
+    .contact-info {
+        border-right: none; /* Remove border on mobile */
+        border-bottom: 1px solid #eee; /* Add bottom border */
+        padding-bottom: 30px;
+        margin-bottom: 30px;
+    }
+    .contact-form {
+        padding-top: 0;
+    }
+    .contact-page h2 {
+        font-size: 30px;
+    }
+    .contact-info h3, .contact-form h3 {
+        font-size: 24px;
+    }
+}
+
+/* Keyframe Animations */
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

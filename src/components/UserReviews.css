@@ -1,0 +1,128 @@
+/* UserReviews.css */
+.reviews-section {
+    padding: 60px 20px; /* Increased padding */
+    background-color: #f8f9fa; /* Light background */
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+}
+
+.reviews-section h2 {
+    margin-bottom: 40px; /* More space below heading */
+    color: #e60000;
+    font-size: 36px; /* Larger heading */
+    position: relative;
+}
+
+.reviews-section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #00509d; /* Blue underline */
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.reviews-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px; /* Increased gap */
+    margin-bottom: 50px; /* More space below reviews */
+}
+
+.review-card {
+    background-color: #fff;
+    border-radius: 15px; /* More rounded corners */
+    padding: 25px; /* Increased padding */
+    width: 300px; /* Slightly wider cards */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1); /* Stronger shadow */
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-8px) scale(1.02); /* Lift and slight scale */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* Stronger shadow on hover */
+}
+
+.review-card h4 {
+    margin: 0 0 10px;
+    color: #00509d;
+    font-size: 20px; /* Larger name font */
+}
+
+.review-card .stars {
+    color: #ffc107; /* Brighter gold for stars */
+    margin-bottom: 12px;
+    font-size: 18px; /* Larger star rating */
+}
+
+.review-card p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.7;
+}
+
+.review-form {
+    max-width: 600px; /* Wider form */
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* More space between form elements */
+    background: #ffffff;
+    padding: 40px; /* Increased padding */
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.review-form h3 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 28px;
+    text-align: center;
+}
+
+.review-form input,
+.review-form select,
+.review-form textarea {
+    padding: 14px 18px; /* Increased padding */
+    font-size: 16px; /* Larger font size */
+    border-radius: 8px; /* More rounded corners */
+    border: 1px solid #ddd;
+    resize: vertical;
+    background-color: #fefefe;
+    transition: all 0.3s ease;
+}
+
+.review-form input:focus,
+.review-form select:focus,
+.review-form textarea:focus {
+    outline: none;
+    border-color: #e60000;
+    box-shadow: 0 0 8px rgba(230, 0, 0, 0.2);
+    background-color: #fff;
+}
+
+.review-form button {
+    padding: 15px;
+    background-color: #e60000;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.review-form button:hover {
+    background-color: #cc0000;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.review-form button:active {
+    transform: translateY(0);
+}

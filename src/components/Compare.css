@@ -1,0 +1,204 @@
+/* Compare.css */
+.compare-container {
+    padding: 2rem;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa; /* Light background */
+    min-height: calc(100vh - var(--navbar-height) - var(--footer-height)); /* Ensure it takes full height */
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 38px;
+}
+
+.compare-container p {
+    text-align: center;
+    font-size: 17px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.car-select {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px; /* Space between select boxes */
+    margin-bottom: 40px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.car-select label {
+    display: flex; /* Use flex for checkbox and text alignment */
+    align-items: center;
+    background-color: #eef1f4;
+    padding: 12px 20px;
+    border-radius: 25px; /* Pill shape */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    color: #333;
+    border: 1px solid transparent; /* Default transparent border */
+}
+
+.car-select label:hover {
+    background-color: #e0e6ec;
+    transform: translateY(-3px); /* Subtle lift on hover */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.car-select input[type="checkbox"] {
+    margin-right: 10px;
+    /* Custom checkbox styling */
+    appearance: none; /* Hide default checkbox */
+    width: 20px;
+    height: 20px;
+    border: 2px solid #e60000;
+    border-radius: 4px;
+    position: relative;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.car-select input[type="checkbox"]:checked {
+    background-color: #e60000;
+    border-color: #e60000;
+}
+
+.car-select input[type="checkbox"]:checked::after {
+    content: '✔'; /* Checkmark for checked state */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 14px;
+}
+
+.car-select input[type="checkbox"]:disabled + span {
+    opacity: 0.7; /* Dim disabled text */
+    cursor: not-allowed;
+}
+
+/* Highlight selected label */
+.car-select input[type="checkbox"]:checked + span {
+    color: #e60000; /* Red text for selected */
+    border-color: #e60000; /* Red border for selected */
+}
+.car-select label.selected {
+    background-color: #ffe0e0; /* Lighter red background for selected */
+    border-color: #e60000;
+    color: #e60000;
+}
+
+
+.compare-table {
+    width: 100%;
+    border-collapse: separate; /* Use separate for rounded corners on cells */
+    border-spacing: 0; /* Remove default cell spacing */
+    margin-top: 30px;
+    background-color: #fff;
+    border-radius: 15px; /* Rounded corners for the whole table */
+    overflow: hidden; /* Ensures rounded corners are visible */
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1); /* Deeper shadow */
+    animation: fadeIn 1s ease-out; /* Fade-in animation for the table */
+}
+
+.compare-table th,
+.compare-table td {
+    border: 1px solid #eee; /* Lighter borders */
+    padding: 15px; /* Increased padding */
+    text-align: center;
+    vertical-align: middle;
+    font-size: 16px;
+    color: #333;
+}
+
+.compare-table th {
+    background-color: #f0f2f5; /* Light grey header */
+    color: #00509d; /* Blue header text */
+    font-weight: 700;
+    position: sticky; /* Make headers sticky */
+    top: 0;
+    z-index: 1;
+}
+
+.compare-table td:first-child {
+    font-weight: 600; /* Bolder first column (feature name) */
+    background-color: #f7f9fb;
+    color: #222;
+    text-align: left; /* Align feature name to left */
+}
+
+/* Specific styling for the first column of the header */
+.compare-table th:first-child {
+    background-color: #e0e5ea; /* Slightly different background for the corner header cell */
+}
+
+/* Stripes for rows */
+.compare-table tbody tr:nth-child(even) {
+    background-color: #fefefe;
+}
+.compare-table tbody tr:nth-child(odd) {
+    background-color: #fff;
+}
+
+/* No cars selected message */
+.no-cars-selected {
+    text-align: center;
+    font-size: 18px;
+    color: #888;
+    padding: 50px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-top: 30px;
+}
+
+/* Responsive table */
+@media (max-width: 768px) {
+    .compare-table, .compare-table tbody, .compare-table td, .compare-table th, .compare-table tr {
+        display: block; /* Make table elements behave like block elements */
+    }
+
+    .compare-table thead {
+        display: none; /* Hide table headers (but not important for accessibility) */
+    }
+
+    .compare-table tr {
+        margin-bottom: 20px;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .compare-table td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    .compare-table td::before {
+        content: attr(data-label); /* Use data-label for content */
+        position: absolute;
+        left: 10px;
+        width: calc(50% - 20px);
+        padding-right: 10px;
+        white-space: nowrap;
+        text-align: left;
+        font-weight: bold;
+        color: #00509d;
+    }
+}
+
+/* Keyframe Animations (re-used from other components or new ones) */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

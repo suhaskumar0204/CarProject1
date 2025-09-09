@@ -1,0 +1,21 @@
+/* ImageZoom.css */
+.zoom-image-container {
+    overflow: hidden; /* Ensures image zoom stays within bounds */
+    border-radius: 10px; /* Matches car card border-radius */
+    height: 260px; /* Fixed height for consistent card appearance */
+    display: flex; /* Helps center image if it doesn't fill entirely */
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0; /* Placeholder background */
+}
+
+.zoom-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures image covers the area */
+    transition: transform 0.1s ease-in-out; /* Smoother and more distinct transition */
+}
+
+.zoom-image-container:hover img {
+    transform: scale(1.15); /* Slightly more zoom on hover */
+}
